@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>睡眠スコア プライバシーポリシー</title>
+<style>
+  body { font-family: system-ui, "Hiragino Sans", "Yu Gothic", sans-serif; line-height: 1.75; max-width: 720px; margin: 0 auto; padding: 24px 20px 64px; color: #1b1b21; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  .date { color: #666; font-size: .9rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #f3f3fa; }
+</style>
+</head>
+<body>
+<h1>睡眠スコア プライバシーポリシー</h1>
+<p class="date">制定日・最終更新日: 2026年12月12日</p>
+
+<p>本ポリシーは、Android アプリ「睡眠スコア」（パッケージ名 jp.ko84n.sleepscore、以下「本アプリ」）が扱う情報と、その取り扱い方法を説明するものです。</p>
+
+<h2>1. 本アプリが扱うデータ</h2>
+<table>
+<tr><th>データ</th><th>取得元</th><th>利用目的</th></tr>
+<tr><td>睡眠セッション（就寝・起床時刻、睡眠ステージ、記録したアプリ名）</td><td>Health Connect（読み取り）</td><td>睡眠スコア・傾向・アドバイスの計算と表示、朝の通知、ホーム画面ウィジェットの表示</td></tr>
+<tr><td>1日ごとの歩数（利用者が許可した場合のみ）</td><td>Health Connect（読み取り）</td><td>歩数とその夜の睡眠スコアの比較、アドバイスの作成</td></tr>
+<tr><td>手動で入力した就寝・起床時刻</td><td>利用者の入力</td><td>Health Connect への睡眠記録の書き込み</td></tr>
+<tr><td>画面のオン・オフの時刻（利用者が「使用状況へのアクセス」を許可した場合のみ。どのアプリを使ったかは読み取りません）</td><td>Android の使用状況（UsageStatsManager）</td><td>寝る前・夜中のスマホ利用時間の表示、睡眠スコアとの比較、アドバイスの作成</td></tr>
+<tr><td>朝の目覚めの評価（3段階）と、寝る前にしたこと（カフェイン、お酒、運動、入浴、遅い食事、たばこ）の記録</td><td>利用者の入力</td><td>記録の有無ごとのスコアの比較、アドバイスの作成</td></tr>
+<tr><td>次に鳴るアラームの時刻</td><td>Android のアラーム設定（AlarmManager）</td><td>「今夜の準備」での就寝時刻の目安の計算</td></tr>
+<tr><td>アプリの設定（目標睡眠時間、目標就寝時刻、年代、通知の設定など）</td><td>利用者の入力</td><td>アプリの動作（年代は深い睡眠の目安の調整に使用）</td></tr>
+</table>
+<p>これらのデータはすべて端末内で処理・保存されます。<strong>睡眠データやスマホの利用状況を開発者や外部のサーバーへ送信することはありません。</strong>また、広告、信用評価、第三者への販売・提供には一切使用しません。</p>
+
+<h2>2. Health Connect のデータについて</h2>
+<p>本アプリは、利用者が許可した範囲でのみ Health Connect のデータにアクセスします。</p>
+<ul>
+  <li><strong>睡眠の読み取り</strong>：スコアの計算と表示に使います。</li>
+  <li><strong>歩数の読み取り</strong>（任意）：「記録」タブで、よく歩いた日とそうでない日の夜のスコアを比べるために使います。</li>
+  <li><strong>睡眠の書き込み</strong>：「睡眠を記録」で利用者が入力した記録の保存にのみ使います。ほかのアプリの記録を変更・削除することはありません。</li>
+  <li><strong>バックグラウンドでの読み取り</strong>（任意）：アプリを開いていないときに、朝の睡眠スコア通知とウィジェットを更新するために使います。</li>
+</ul>
+<p>Health Connect から取得したデータの利用は、<a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect の権限に関するポリシー</a>（制限付き使用の要件を含む）に従います。</p>
+<p>許可は、端末の Health Connect の設定からいつでも取り消せます。</p>
+<p>スマホの利用状況の読み取りは、端末の「設定」→「使用状況へのアクセス」で「睡眠スコア」をオフにすると、いつでも止められます。</p>
+
+<h2>3. 端末内 AI（Gemini Nano）とGoogle ML Kit について</h2>
+<p>対応端末では、Google の ML Kit GenAI API を通じて端末内の AI モデル（Gemini Nano）がアドバイス文を作成します。AI への入力（睡眠スコアの内訳、歩数、目覚めの評価や寝る前の記録など）は端末内で処理され、外部に送信されません。</p>
+<p>ただし ML Kit は、機能の改善と不具合の調査のため、端末情報、アプリ情報、性能指標、API の設定、入出力のサイズ、エラーコード、端末・利用者の識別子、設定言語などの<strong>診断・利用状況データ</strong>を Google に送信することがあります。睡眠データそのものは含まれません。詳細は <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit のデータ開示</a> をご覧ください。</p>
+<p>AI コメントは、アプリの設定でいつでもオフにできます。</p>
+
+<h2>4. データの保存と削除</h2>
+<ul>
+  <li>アプリの設定、目覚めの評価と寝る前の記録、ウィジェット表示用の情報は、端末内のアプリ領域にのみ保存されます。アプリをアンインストールすると削除されます。</li>
+  <li>Health Connect 内のデータは、Health Connect のアプリから確認・削除できます。</li>
+</ul>
+
+<h2>5. 健康に関する注意</h2>
+<p>本アプリのスコアとアドバイスは一般的な目安であり、医療上の診断・治療・予防を目的としたものではありません。睡眠に関する不安が続く場合は医療機関にご相談ください。</p>
+
+<h2>6. 子どもの利用</h2>
+<p>本アプリは13歳未満の子どもを対象としていません。</p>
+
+<h2>7. 本ポリシーの変更</h2>
+<p>本ポリシーを変更する場合は、このページで公開し、最終更新日を更新します。</p>
+
+<h2>8. お問い合わせ</h2>
+<p>本アプリとプライバシーに関するお問い合わせ: <a href="mailto:ko8.apps@gmail.com">ko8.apps@gmail.com</a></p>
+</body>
+</html>
